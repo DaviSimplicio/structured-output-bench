@@ -1,0 +1,8 @@
+{
+  "correct": "pass",
+  "invalid": "invalid_json",
+  "wrong": "semantic_mismatch",
+  "missing": "schema_failure",
+  "timeout": "provider_timeout",
+  "unknown_usage": "pass"
+}

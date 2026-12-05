@@ -1,0 +1,59 @@
+[
+  {
+    "id": "correct",
+    "text": "Route the delayed supplier shipment to logistics, normal priority.",
+    "expected": {
+      "department": "logistics",
+      "priority": "normal"
+    },
+    "fixture": "{\"department\":\"logistics\",\"priority\":\"normal\"}",
+    "usage": {
+      "eval_count": 12
+    }
+  },
+  {
+    "id": "invalid",
+    "text": "Billing needs an urgent refund review.",
+    "expected": {
+      "department": "billing",
+      "priority": "urgent"
+    },
+    "fixture": "unprocessable"
+  },
+  {
+    "id": "wrong",
+    "text": "Please ask billing about the invoice. Normal priority.",
+    "expected": {
+      "department": "billing",
+      "priority": "normal"
+    },
+    "fixture": "{\"department\":\"logistics\",\"priority\":\"normal\"}"
+  },
+  {
+    "id": "missing",
+    "text": "Urgent access issue for technical support.",
+    "expected": {
+      "department": "support",
+      "priority": "urgent"
+    },
+    "fixture": "{\"department\":\"support\"}"
+  },
+  {
+    "id": "timeout",
+    "text": "Normal question about stock delivery for logistics.",
+    "expected": {
+      "department": "logistics",
+      "priority": "normal"
+    },
+    "fixture": null
+  },
+  {
+    "id": "unknown_usage",
+    "text": "Normal login guidance for technical support.",
+    "expected": {
+      "department": "support",
+      "priority": "normal"
+    },
+    "fixture": "{\"department\":\"support\",\"priority\":\"normal\"}"
+  }
+]
